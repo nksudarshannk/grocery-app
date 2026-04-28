@@ -1,38 +1,561 @@
-.App {
-  text-align: center;
+
+
+.navbarwrapper {
+    width: 100%;
+    height: 100px;
+    background-color: #f1f1f1;
+    box-shadow: 0px 0px 3px 3px rgba(0, 0, 0, 0.2);
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+    align-items: center;
+    /* alignitem it will dsiplay in center  */
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.NavLink {
+    text-decoration: none;
+    /* it will remove the underline */
+    font-size: 16px;
+    font-family: 600;
+    color: #333;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.NavLink:hover {
+    text-decoration: underline;
+    /* it will when we place on the browser it will show underline HOMe ->HOMe */
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.navmenu {
+    display: flex;
+    gap: 30px;
+}
+
+.active {
+    color: red;
+}
+
+.textour {
+    color: rgb(50, 50, 55);
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.vision {
+    color: #13a4cc;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.aboutwrapper {
+    padding: 10px;
+    justify-content: space-around;
+    align-items: center;
+    display: flex;
+    padding-top: 40px;
+}
+
+.textcontainer {
+    width: 60%;
+    text-align: justify;
+    color: black;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.featurettitle {
+    font-size: 32px;
+    font-weight: bold;
+    color: #13a4cc;
+    text-align: center;
+}
+
+.featureboxwrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    padding-bottom: 60px;
+    row-gap: 30px;
+    
+}
+
+.Card {
+    width: 300px;
+    height: 200px;
+    text-align: center;
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+    border-radius: 6px;
+    padding-top: 20px;
+    transition: transform 500ms;
+    cursor: pointer;
+}
+
+.cardtitle{
+    padding: 10px;
+}
+.Card:hover
+{
+    transform:scale(1.1)
+}
+
+.cardtitle{
+color: #022202;
+font-size: 14px;
+font-weight: bold;
+}
+
+.contactheader
+{
+    font-size:32px;
+    font-weight: bold;
+    color:#094857;
+     text-align: center;
+     padding: 40px;
+}
+.contacttext{
+    font-size: 32px;
+    color: #13a4cc;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+}
+.trust{
+    font-size: 32px;
+    color: #094857;
+    text-transform: uppercase;
+    padding: 10px;
+
+}
+
+.partner{
+        font-size: 32px;
+        color: #13a4cc;
+}
+
+.tetx{
+    font-size: 20px;
+    color: rgb(161, 189, 180);
+    font-weight: bold;
+
+}
+
+/* //contact  */
+.contactcardq{
+    width: 400px;
+    height: 250px;
+    background-color:white;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 5px 15px 0px;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    /* // it is used to delay the time of  */
+    transition: transform 500ms ease-in-out;
+    cursor:pointer;
+}
+/* it is used for the zoom in effect */
+.contactcardq:hover{
+    transform:scale(1.1);
+    background-color:f1f1f1;
+}
+.contactcardwrapper{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    row-gap:30px;
+}
+
+.contactlocation{
+    width: auto;
+    /* // it will autoadjust the height */
+    min-height: 30px;
+    padding: 12px;
+    border:2px solid rgb(61, 82, 126);
+    border-radius: 14px;
+    color: black;
+}
+
+.CONTACTADD{
+    padding: 10px;
+    text-align: center;
+}
+
+.CONTACTADD{
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* for homesection  first apply css for main div */
+.homesection{
+height: 600px;
+width: 100% ;
+background-image: url("https://wallpapercat.com/w/full/4/3/a/1274149-3840x2160-desktop-4k-ship-wallpaper-photo.jpg");
+background-size: 100% 100%;
+background-repeat: no-repeat;
+/* margin top which is used to cover the gap netween home and image */
+margin-top: -20px;
+text-align: left;
+padding-left: 20px;
+}
+
+.yourSolution{
+    font-size: 32px;
+    color: white;
+   
+    font-weight: bold;
+    
+}
+.marineservice{
+    font-size: 30px;
+    color: #f1f1f1;
+    line-height: 30px;
+   
+    font-weight: bold;
+}
+.createreqbtn{
+    width: 240px;
+    height: 40px;
+    padding: 8px;
+    border:1px solid #252727;
+    outline: none;
+    background-color: #e9e9e9;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.createreqbtn:hover{
+    background-color: #988888;
+}
+
+
+.homesection2{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    
+}
+
+.highligh
+{
+    text-align: center;
+    color: #13a4cc;
+    font-family: 32px;
+}
+.Highlightcard{
+    font-size: 30px;
+    text-align: center;
+    color: #f1f1f181;
+    flex-direction: column;
+    gap:10px
+}
+
+.count{
+    font-size: 30px;
+    color: #022202;
+    font-weight:bold;
+}
+
+.label{
+    font-size: 30px;
+    font-weight: normal;
+    color:#4491a4;
+}
+
+.Highlightcard{
+    background-color: #f1f1f1;
+    border-radius: 10px;
+    width:250px;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 60px;
+}
+
+.homesection3{
+    width: 100%;
+    height: 500px;
+    background-color:skyblue;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    
+}
+
+.formsection1{
+    width:48%;
+    min-height: 500px;
+}
+.shipSection{
+    background-image: url(https://ik.imagekit.io/auwine2hh/ChatGPT%20Image%20Mar%2021,%202026,%2003_11_38%20PM.png);
+;
+}
+.h1whta{
+    text-align: center;
   color: white;
+  font-size: 30px;
 }
 
-.App-link {
-  color: #61dafb;
+.formsection1{
+    width: 49%;
+    min-height: 500px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+
+.formsection2{
+    width:49%;
+}
+
+.form-container{
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 10px 30px rgba(0 0 0 0  0 08);
+    
+}
+
+.shipSection{
+background-image: url(https://ik.imagekit.io/auwine2hh/ChatGPT%20Image%20Mar%2021,%202026,%2003_11_38%20PM.png);
+background-size: 100% 150%;
+width: 100%;
+background-repeat: no-repeat;
+height: 300px;
+}
+
+.formsection2{
+    width: 49%;
+}
+.toogle button
+{
+    
+    padding:10px;
+    border-radius: 20px;
+    border:none;
+    background-color: #f1f5f9;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.5s;
+    width: 120px;
+}
+.toogle button.toggleactive
+{
+    background-color: #5bc936;
+    color: rgb(94, 136, 184);
+    font-weight: 500;
+}
+.toogle{
+    display: flex;
+    gap:20px;
+}
+
+.form{
+   
+    display: flex;
+    flex-direction: column;
+    gap:14px;
+}
+
+.form-container{
+    background-color: white;
+    padding: 14px;
+    border-radius: 14px;
+    width: 100%;
+    max-width: 600px;
+    margin-top: 60px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    font-family: "Inter",sans-serif;
+}
+
+.form-title 
+{
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.emailrow
+{
+    display: flex;
+    justify-content: space-between;
+}
+
+.inputfiled{
+    width:100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border:1px solid #e2e2e2;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s;
+    box-sizing: border-box;
+}
+
+.inputfiled:focus{
+    border-color: #0ea5b7;
+    box-shadow: 0 0 0 2px  rgba(14,165,183,0.1);
+}
+
+ 
+.emailrow{
+display: flex;
+gap:10px;
+}
+.emailrow .email-input{
+    display: flex;
+    gap:10px;
+
+}
+
+
+.phonerow{
+    display: flex;
+    gap:6px;
+    flex:1;
+}
+.phonerow select{
+    width:80px;
+}
+
+.fileuploder{
+    display:flex;
+    flex-direction: column;
+    gap:6px;
+    font-size: 13px;
+    color: #647464;
+}
+
+textarea.input-field{
+    min-height: 80px;
+    resize: none;
+}
+
+.submit-btn{
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.submit-btn:hover{
+    background: #0ea5b7;
+}
+@media(max-width:40px){
+    .row{
+        flex-direction: column;
+    }
+}
+
+.points{
+
+width:100%;
+height: 100px;
+display: flex;
+align-items: center;
+justify-content: space-evenly;
+}
+
+.journey{
+    color: white;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.connect{
+    font-size: 24px;
+    font-weight: 600;
+    color:white;
+    text-align: center;
+}
+
+.header{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap:10px;
+}
+
+.createrequestwrapper{
+    width: auto;
+    min-height:100vh;
+    background-color: #ffffff;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.header{
+    font-size: 28px;
+    font-weight: bold;
+    color:black;
+}
+.Formcontain{
+    background-color: white;
+    box-shadow: 0px 0px 3px 3px #dcdada;
+    width: 97%;
+    height: auto;
+    padding:20px;
+    border-radius: 10px;
+}
+
+.grid{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    row-gap: 20px;
+}
+
+.reqnofield
+{
+    width:240px;
+    height:35px;
+    border-radius: 10px;
+    /* padding:0px 6px 0px 6px it is used like top right bottom left */
+    padding:0px 6px 0px 6px
+}
+.reqno{
+    width:240px;
+    height: 35px;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 6px;
+    
+    
+}
+
+.datepicker{
+width: 250px;
+height: 35px;
+border-radius: 10px;
+border:1px solid black;
+padding-left: 4px;
+padding-right: 4px;
+}
+
+
+.remarks{
+    width: 300px;
+    height:100px;
+    border-radius: 8px;
+    border:2px solid black;
+    outline: none;
+}
+
+.OrderRequest{
+    width: auto;
+    height: 35px;
+    padding: 0px 10px 0px 10px;
+    background-color: #0ea5b7;
+    outline: none;
+    border-radius: 4px;
+    border: 1px solid black;
+    color: white;
+    cursor: pointer;
+ 
 }
